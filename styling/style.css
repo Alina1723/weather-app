@@ -1,0 +1,91 @@
+body {
+  background-color: #f9f7fe;
+}
+hr {
+  border-color: #f9f7fe;
+}
+.container {
+  font-family: "Nata Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background-color: white;
+  padding: 20px;
+  border: 1px solid white;
+  border-radius: 10px;
+  box-shadow: 3px 3px 10px 3px rgb(0, 0, 0, 0.1);
+  margin: 30px auto;
+  max-width: 550px;
+  display: block;
+}
+header {
+  margin: 10px 0;
+}
+ul li {
+  list-style: none;
+  display: inline-block;
+}
+
+.search-bar,
+.search-button {
+  padding: 15px;
+  border-radius: 8px;
+}
+.search-bar {
+  background: #f9f7fe;
+  border: none;
+  width: 65%;
+}
+.search-button {
+  background: #885df1;
+  color: white;
+  border: none;
+  width: 20%;
+  transition: all 150ms ease-in-out;
+}
+.search-button:hover {
+  cursor: pointer;
+  box-shadow: 2px 2px 2px 1px rgb(0, 0, 0, 0.1);
+  background: #6a49bc;
+}
+footer {
+  text-align: left;
+}
+small {
+  color: #69686d;
+}
+small a {
+  color: #6a49bc;
+}
+.city {
+  line-height: 5px;
+  font-size: 45px;
+}
+.current-weather {
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+}
+.current-weather p {
+  color: #69686d;
+}
+.current-weather strong {
+  color: #f65282;
+  font-weight: 700;
+}
+
+.city-temperature {
+  font-size: 65px;
+}
+.city-temperature-emoji {
+  position: relative;
+  font-size: 50px;
+  top: -5px;
+}
+.city-temperature-value {
+  font-weight: 600;
+}
+.city-temperature-unit {
+  position: relative;
+  font-size: 20px;
+  top: -30px;
+}

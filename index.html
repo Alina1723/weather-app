@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/axios@1.6.7/dist/axios.min.js"></script>
+    <title>Weather app</title>
+    <link rel="stylesheet" href="styling/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@700&family=Libertinus+Keyboard&family=Nata+Sans:wght@100..900&family=Poiret+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <form>
+          <input
+            type="search"
+            name="city"
+            placeholder="Enter a city"
+            id="search-input"
+            class="search-bar"
+          />
+          <input type="submit" value="Search" class="search-button" />
+        </form>
+      </header>
+      <br />
+      <hr />
+      <div class="current-weather">
+        <div>
+          <h1 class="city" id="current-city">Tallinn</h1>
+
+          <p>
+            <span id="current-date">Wednesday 20:15</span>, few clouds <br />
+            Humidity: <strong>82%</strong>, Wind: <strong>3.09km/h</strong>
+          </p>
+        </div>
+        <div class="city-temperature">
+          <span class="city-temperature-emoji">🌧️</span
+          ><span class="city-temperature-value" id="current-temp-value">12</span
+          ><span class="city-temperature-unit">°C</span>
+        </div>
+      </div>
+      <div class="week-forecast">
+        <ul>
+          <li class="day-weather">
+            Mon <br />
+            ☁️ 13° 10°
+          </li>
+          <li class="day-weather">
+            Tue <br />
+            🌧️ 15° 11°
+          </li>
+          <li class="day-weather">
+            Wed <br />
+            ⛅ 16° 11°
+          </li>
+          <li class="day-weather">
+            Thu <br />
+            ☀️ 15° 10°
+          </li>
+          <li class="day-weather">
+            Fri <br />
+            ⛅ 14° 9°
+          </li>
+        </ul>
+      </div>
+      <hr />
+      <small>
+        This project was coded by
+        <a
+          href="https://www.linkedin.com/in/alina-bassova-3a532b131/"
+          target="_blank"
+          >Alina</a
+        >
+        and is <a href="#" target="_blank"> on GitHub</a> and
+        <a href="#" target="_blank">hosted on Netlify</a>
+      </small>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
